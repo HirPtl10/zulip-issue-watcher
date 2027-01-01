@@ -1,0 +1,46 @@
+name: Zulip issue watcher
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: zulip-issue-watcher
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore watcher state
+        run: |
+          if git fetch origin watcher-state; then
+            git show origin/watcher-state:.watcher-state.json > .watcher-state.json
+          else
+            echo '{"version":1,"issues":{},"notified":[]}' > .watcher-state.json
+          fi
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install -r requirements.txt
+      - run: python -m src.main --notify
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Persist watcher state
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          rm -rf "$RUNNER_TEMP/watcher-state"
+          if git fetch origin watcher-state; then
+            git worktree add "$RUNNER_TEMP/watcher-state" origin/watcher-state
+          else
+            git worktree add --detach "$RUNNER_TEMP/watcher-state" HEAD
+            git -C "$RUNNER_TEMP/watcher-state" switch --orphan watcher-state
+            git -C "$RUNNER_TEMP/watcher-state" rm -rf . >/dev/null 2>&1 || true
+          fi
+          cp .watcher-state.json "$RUNNER_TEMP/watcher-state/.watcher-state.json"
+          git -C "$RUNNER_TEMP/watcher-state" add .watcher-state.json
+          git -C "$RUNNER_TEMP/watcher-state" commit -m "Update watcher state"
+          git -C "$RUNNER_TEMP/watcher-state" push origin HEAD:watcher-state
