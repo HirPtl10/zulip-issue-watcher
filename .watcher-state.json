@@ -1,0 +1,857 @@
+{
+  "initialized": true,
+  "issues": {
+    "10744": {
+      "assignees": [
+        "sameerkrdev"
+      ],
+      "labels": [
+        "area: api",
+        "area: channel settings",
+        "bug",
+        "has completion candidate",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 10744,
+      "status": "in progress",
+      "title": "Switch webapp to subscribe/unsubscribe from streams by ID",
+      "updated_at": "2026-12-31T15:33:27Z",
+      "url": "https://github.com/zulip/zulip/issues/10744"
+    },
+    "10884": {
+      "assignees": [
+        "johnnelsan"
+      ],
+      "labels": [
+        "area: keyboard ui",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 10884,
+      "status": "in progress",
+      "title": "Support Ctrl-N/P for moving in dropdowns on macOS",
+      "updated_at": "2026-12-26T18:32:08Z",
+      "url": "https://github.com/zulip/zulip/issues/10884"
+    },
+    "10888": {
+      "assignees": [
+        "rokadepiyush49-rgb"
+      ],
+      "labels": [
+        "accessibility",
+        "help wanted",
+        "in progress",
+        "needs reproducer",
+        "priority: high"
+      ],
+      "number": 10888,
+      "status": "in progress",
+      "title": "accessibility: Entire message history seems to be visible, causing spurious live region activity",
+      "updated_at": "2026-12-26T18:25:06Z",
+      "url": "https://github.com/zulip/zulip/issues/10888"
+    },
+    "11637": {
+      "assignees": [
+        "vids0706"
+      ],
+      "labels": [
+        "area: search",
+        "help wanted",
+        "in progress",
+        "new feature"
+      ],
+      "number": 11637,
+      "status": "in progress",
+      "title": "search for reactions",
+      "updated_at": "2026-12-06T07:23:44Z",
+      "url": "https://github.com/zulip/zulip/issues/11637"
+    },
+    "14099": {
+      "assignees": [
+        "srinjoyeegoswami"
+      ],
+      "labels": [
+        "area: onboarding",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 14099,
+      "status": "in progress",
+      "title": "Consider using mailcheck to help avoid typos in email addresses",
+      "updated_at": "2026-12-27T03:50:12Z",
+      "url": "https://github.com/zulip/zulip/issues/14099"
+    },
+    "14433": {
+      "assignees": [
+        "Rama542"
+      ],
+      "labels": [
+        "area: notifications (other)",
+        "area: onboarding",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 14433,
+      "status": "in progress",
+      "title": "Send a new test notification when notifications are enabled",
+      "updated_at": "2027-01-01T07:06:07Z",
+      "url": "https://github.com/zulip/zulip/issues/14433"
+    },
+    "158": {
+      "assignees": [
+        "Pranjal2007v"
+      ],
+      "labels": [
+        "area: notifications (messages)",
+        "area: settings (user)",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 158,
+      "status": "in progress",
+      "title": "Limit unread count in narrowed browser tab to in-scope messages",
+      "updated_at": "2026-12-25T17:24:34Z",
+      "url": "https://github.com/zulip/zulip/issues/158"
+    },
+    "16040": {
+      "assignees": [
+        "Bhavana-bit"
+      ],
+      "labels": [
+        "area: settings (admin/org)",
+        "help wanted",
+        "in progress",
+        "ux"
+      ],
+      "number": 16040,
+      "status": "in progress",
+      "title": "Distinguish between full and new members in organization settings",
+      "updated_at": "2026-12-28T11:53:42Z",
+      "url": "https://github.com/zulip/zulip/issues/16040"
+    },
+    "17495": {
+      "assignees": [
+        "jadaun-abhay"
+      ],
+      "labels": [
+        "area: settings (admin/org)",
+        "has completion candidate",
+        "help wanted",
+        "in progress",
+        "new feature"
+      ],
+      "number": 17495,
+      "status": "in progress",
+      "title": "Add support for checkbox-style custom profile fields",
+      "updated_at": "2026-11-27T06:55:16Z",
+      "url": "https://github.com/zulip/zulip/issues/17495"
+    },
+    "17968": {
+      "assignees": [
+        "rsnj5"
+      ],
+      "labels": [
+        "area: channel settings",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 17968,
+      "status": "in progress",
+      "title": "Allow organization administrators to set default colors for channels",
+      "updated_at": "2026-12-31T17:54:29Z",
+      "url": "https://github.com/zulip/zulip/issues/17968"
+    },
+    "18846": {
+      "assignees": [
+        "khallark"
+      ],
+      "labels": [
+        "area: right sidebar",
+        "bug",
+        "has completion candidate",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 18846,
+      "status": "in progress",
+      "title": "Personal presence dot should match presence status shown to other users",
+      "updated_at": "2026-11-16T16:17:52Z",
+      "url": "https://github.com/zulip/zulip/issues/18846"
+    },
+    "19166": {
+      "assignees": [
+        "jbrown226"
+      ],
+      "labels": [
+        "area: compose (typeahead)",
+        "bug",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 19166,
+      "status": "in progress",
+      "title": "Improve typeahead positioning when cursor is near the top of the screen",
+      "updated_at": "2026-12-27T14:38:56Z",
+      "url": "https://github.com/zulip/zulip/issues/19166"
+    },
+    "19278": {
+      "assignees": [
+        "GAURAVSVNIT"
+      ],
+      "labels": [
+        "area: mobile",
+        "area: production",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 19278,
+      "status": "in progress",
+      "title": "Make remote servers respect our rate limits on requests to the push bouncer",
+      "updated_at": "2026-12-28T16:34:19Z",
+      "url": "https://github.com/zulip/zulip/issues/19278"
+    },
+    "19632": {
+      "assignees": [
+        "prats-24"
+      ],
+      "labels": [
+        "area: message-editing",
+        "has completion candidate",
+        "help wanted",
+        "in progress",
+        "new feature"
+      ],
+      "number": 19632,
+      "status": "in progress",
+      "title": "Allow deleting items in a message's edit history.",
+      "updated_at": "2026-12-31T17:54:26Z",
+      "url": "https://github.com/zulip/zulip/issues/19632"
+    },
+    "20316": {
+      "assignees": [
+        "YEFF190"
+      ],
+      "labels": [
+        "area: emoji",
+        "area: settings (admin/org)",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 20316,
+      "status": "in progress",
+      "title": "Add convenience features to custom emoji upload (drag drop, auto emoji name, multi emoji upload)",
+      "updated_at": "2026-12-29T05:13:39Z",
+      "url": "https://github.com/zulip/zulip/issues/20316"
+    },
+    "21274": {
+      "assignees": [
+        "SATADAL64"
+      ],
+      "labels": [
+        "area: message feed (embeds)",
+        "bug",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 21274,
+      "status": "in progress",
+      "title": "`Escape` sometimes does not work in YouTube previews",
+      "updated_at": "2026-12-22T11:46:26Z",
+      "url": "https://github.com/zulip/zulip/issues/21274"
+    },
+    "23380": {
+      "assignees": [
+        "Kushagra0210"
+      ],
+      "labels": [
+        "area: refactoring",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 23380,
+      "status": "in progress",
+      "title": "Stop using the deprecated \"uri\" terminology in favor of \"url\"",
+      "updated_at": "2026-12-31T05:53:00Z",
+      "url": "https://github.com/zulip/zulip/issues/23380"
+    },
+    "23595": {
+      "assignees": [
+        "SuryaHalder"
+      ],
+      "labels": [
+        "area: compose (typeahead)",
+        "area: internationalization",
+        "bug",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 23595,
+      "status": "in progress",
+      "title": "Topic Edit Typeahead interferes with IME selection",
+      "updated_at": "2026-12-16T17:24:37Z",
+      "url": "https://github.com/zulip/zulip/issues/23595"
+    },
+    "24044": {
+      "assignees": [
+        "fatima01asiflive-cyber"
+      ],
+      "labels": [
+        "area: settings (admin/org)",
+        "bug",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 24044,
+      "status": "in progress",
+      "title": "Disallow spaces & special keywords in Code Playground language field",
+      "updated_at": "2026-12-07T15:48:52Z",
+      "url": "https://github.com/zulip/zulip/issues/24044"
+    },
+    "24065": {
+      "assignees": [
+        "parthongit89"
+      ],
+      "labels": [
+        "area: emoji",
+        "help wanted",
+        "in progress",
+        "ux"
+      ],
+      "number": 24065,
+      "status": "in progress",
+      "title": "Non-square custom emoji image is cropped on upload",
+      "updated_at": "2026-12-29T05:11:23Z",
+      "url": "https://github.com/zulip/zulip/issues/24065"
+    },
+    "24469": {
+      "assignees": [
+        "Nitin-verma15"
+      ],
+      "labels": [
+        "area: modals and overlays",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 24469,
+      "status": "in progress",
+      "title": "Popups show as previous narrow state in browser history (Drafts, Settings, Streams, Shortcuts)",
+      "updated_at": "2026-11-25T21:23:27Z",
+      "url": "https://github.com/zulip/zulip/issues/24469"
+    },
+    "25021": {
+      "assignees": [
+        "rushil23shah-hue"
+      ],
+      "labels": [
+        "area: refactoring",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 25021,
+      "status": "in progress",
+      "title": "Provide better URL encoding primitives",
+      "updated_at": "2026-11-03T09:48:10Z",
+      "url": "https://github.com/zulip/zulip/issues/25021"
+    },
+    "25072": {
+      "assignees": [
+        "aditya24-hum"
+      ],
+      "labels": [
+        "area: message-editing (topics)",
+        "has completion candidate",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 25072,
+      "status": "in progress",
+      "title": "Remove \"Move all messages in this topic\" option when user is known not to have permisssions",
+      "updated_at": "2026-12-23T13:33:18Z",
+      "url": "https://github.com/zulip/zulip/issues/25072"
+    },
+    "26947": {
+      "assignees": [
+        "Zaid5671"
+      ],
+      "labels": [
+        "area: onboarding",
+        "area: settings (admin/org)",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 26947,
+      "status": "in progress",
+      "title": "Show placeholder organization description in organization profile",
+      "updated_at": "2026-12-26T20:13:03Z",
+      "url": "https://github.com/zulip/zulip/issues/26947"
+    },
+    "28612": {
+      "assignees": [
+        "SnippyCodes"
+      ],
+      "labels": [
+        "area: settings (admin/org)",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 28612,
+      "status": "in progress",
+      "title": "Allow Markdown in descriptions of custom profile fields",
+      "updated_at": "2026-10-03T10:57:48Z",
+      "url": "https://github.com/zulip/zulip/issues/28612"
+    },
+    "29028": {
+      "assignees": [
+        "SamikD172"
+      ],
+      "labels": [
+        "area: message-editing",
+        "bug",
+        "help wanted",
+        "in progress",
+        "priority: high"
+      ],
+      "number": 29028,
+      "status": "in progress",
+      "title": "Show message edit button while saving changes",
+      "updated_at": "2026-12-29T17:17:39Z",
+      "url": "https://github.com/zulip/zulip/issues/29028"
+    },
+    "29469": {
+      "assignees": [
+        "prashasticode"
+      ],
+      "labels": [
+        "area: mobile",
+        "area: refactoring",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 29469,
+      "status": "in progress",
+      "title": "Improve typed_endpoint validation for full RemoteServerNotificationPayload types",
+      "updated_at": "2026-12-25T18:41:56Z",
+      "url": "https://github.com/zulip/zulip/issues/29469"
+    },
+    "30077": {
+      "assignees": [
+        "swinilohani616-dot"
+      ],
+      "labels": [
+        "area: settings (admin/org)",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 30077,
+      "status": "in progress",
+      "title": "Make name change permissions more flexible",
+      "updated_at": "2026-12-26T19:11:50Z",
+      "url": "https://github.com/zulip/zulip/issues/30077"
+    },
+    "30931": {
+      "assignees": [
+        "ujjwalv01"
+      ],
+      "labels": [
+        "area: internationalization",
+        "area: search",
+        "bug",
+        "help wanted",
+        "in progress",
+        "priority: high"
+      ],
+      "number": 30931,
+      "status": "in progress",
+      "title": "Fix internationalization for search typeahead",
+      "updated_at": "2026-12-05T19:49:46Z",
+      "url": "https://github.com/zulip/zulip/issues/30931"
+    },
+    "31891": {
+      "assignees": [
+        "pavitar-bhargav"
+      ],
+      "labels": [
+        "area: message feed (embeds)",
+        "bug",
+        "has completion candidate",
+        "help wanted",
+        "in progress",
+        "priority: high"
+      ],
+      "number": 31891,
+      "status": "in progress",
+      "title": "YouTube Link Previews Broken Due to Bot Detection",
+      "updated_at": "2026-12-28T11:53:33Z",
+      "url": "https://github.com/zulip/zulip/issues/31891"
+    },
+    "31985": {
+      "assignees": [
+        "sreecharan-desu"
+      ],
+      "labels": [
+        "area: compose (misc)",
+        "bug",
+        "help wanted",
+        "in progress",
+        "priority: high"
+      ],
+      "number": 31985,
+      "status": "in progress",
+      "title": "Pasting channel links into markdown can silently fail",
+      "updated_at": "2026-10-26T11:51:43Z",
+      "url": "https://github.com/zulip/zulip/issues/31985"
+    },
+    "32138": {
+      "assignees": [
+        "1-FuRy-1"
+      ],
+      "labels": [
+        "area: channel settings",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 32138,
+      "status": "in progress",
+      "title": "Improve error messages when trying to create an already-existing channel",
+      "updated_at": "2026-11-27T12:35:40Z",
+      "url": "https://github.com/zulip/zulip/issues/32138"
+    },
+    "33147": {
+      "assignees": [
+        "hemanthkapa"
+      ],
+      "labels": [
+        "area: mobile web",
+        "area: navbar",
+        "bug",
+        "help wanted",
+        "in progress",
+        "priority: low",
+        "ui experiment"
+      ],
+      "number": 33147,
+      "status": "in progress",
+      "title": "Improve support for expanding navbar channel description on touchscreens.",
+      "updated_at": "2026-11-30T04:13:29Z",
+      "url": "https://github.com/zulip/zulip/issues/33147"
+    },
+    "34006": {
+      "assignees": [
+        "alrikkk"
+      ],
+      "labels": [
+        "area: message-editing (topics)",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 34006,
+      "status": "in progress",
+      "title": "Improve how message move history is displayed",
+      "updated_at": "2026-12-23T07:24:53Z",
+      "url": "https://github.com/zulip/zulip/issues/34006"
+    },
+    "34932": {
+      "assignees": [
+        "YO-WHATS-UP2"
+      ],
+      "labels": [
+        "area: search",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 34932,
+      "status": "in progress",
+      "title": "Rename `dm-including` search filter to `dm-with`",
+      "updated_at": "2026-12-26T18:32:25Z",
+      "url": "https://github.com/zulip/zulip/issues/34932"
+    },
+    "34985": {
+      "assignees": [
+        "bytesyntax-dev"
+      ],
+      "labels": [
+        "area: emoji",
+        "bug",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 34985,
+      "status": "in progress",
+      "title": "Only a few emojis can be set for user status with plain-text emoji theme",
+      "updated_at": "2026-12-30T17:53:44Z",
+      "url": "https://github.com/zulip/zulip/issues/34985"
+    },
+    "35135": {
+      "assignees": [
+        "ayushfaujdar"
+      ],
+      "labels": [
+        "area: refactoring",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 35135,
+      "status": "in progress",
+      "title": "Follow-ups to filter inputs standardization",
+      "updated_at": "2026-12-31T16:40:49Z",
+      "url": "https://github.com/zulip/zulip/issues/35135"
+    },
+    "35976": {
+      "assignees": [
+        "ameyakhyati"
+      ],
+      "labels": [
+        "area: search",
+        "help wanted",
+        "in progress",
+        "ux"
+      ],
+      "number": 35976,
+      "status": "in progress",
+      "title": "Prioritize non-deactivated users in search results",
+      "updated_at": "2026-12-27T06:20:33Z",
+      "url": "https://github.com/zulip/zulip/issues/35976"
+    },
+    "36715": {
+      "assignees": [
+        "rajj28"
+      ],
+      "labels": [
+        "area: settings (admin/org)",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 36715,
+      "status": "in progress",
+      "title": "Add RealmAuditLog entries for CustomProfileField changes",
+      "updated_at": "2026-11-11T18:22:39Z",
+      "url": "https://github.com/zulip/zulip/issues/36715"
+    },
+    "37425": {
+      "assignees": [
+        "FasihaKhanamDalazak"
+      ],
+      "labels": [
+        "area: uploads",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 37425,
+      "status": "in progress",
+      "title": "Notify clients when attachment is deleted",
+      "updated_at": "2026-12-27T07:19:03Z",
+      "url": "https://github.com/zulip/zulip/issues/37425"
+    },
+    "37618": {
+      "assignees": [
+        "Sarvesh-ml"
+      ],
+      "labels": [
+        "area: navbar",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 37618,
+      "status": "in progress",
+      "title": "Show warning banner when API rate limit is exceeded",
+      "updated_at": "2026-12-02T18:02:11Z",
+      "url": "https://github.com/zulip/zulip/issues/37618"
+    },
+    "38156": {
+      "assignees": [
+        "ishsarin"
+      ],
+      "labels": [
+        "area: modals and overlays",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 38156,
+      "status": "in progress",
+      "title": "Allow navigating to user profile modal with \"back\" button",
+      "updated_at": "2026-12-29T11:53:19Z",
+      "url": "https://github.com/zulip/zulip/issues/38156"
+    },
+    "38839": {
+      "assignees": [
+        "shrutisachan08"
+      ],
+      "labels": [
+        "area: data import/export",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 38839,
+      "status": "in progress",
+      "title": "Improve how Mattermost threads are converted.",
+      "updated_at": "2026-12-30T10:03:22Z",
+      "url": "https://github.com/zulip/zulip/issues/38839"
+    },
+    "39005": {
+      "assignees": [
+        "shauryasrivastava8b8378-ops"
+      ],
+      "labels": [
+        "area: keyboard ui",
+        "area: modals and overlays",
+        "bug",
+        "has completion candidate",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 39005,
+      "status": "in progress",
+      "title": "Keyboard navigation for message action buttons in overlays",
+      "updated_at": "2026-12-30T14:37:45Z",
+      "url": "https://github.com/zulip/zulip/issues/39005"
+    },
+    "39342": {
+      "assignees": [
+        "ShayanMuhammad-CS"
+      ],
+      "labels": [
+        "area: css quality and modernization",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 39342,
+      "status": "in progress",
+      "title": "Complete legacy banners migration, remove Bootstrap alert CSS",
+      "updated_at": "2027-01-01T05:47:10Z",
+      "url": "https://github.com/zulip/zulip/issues/39342"
+    },
+    "39794": {
+      "assignees": [
+        "sonua11y"
+      ],
+      "labels": [
+        "area: compose",
+        "area: compose (banners & validation)",
+        "area: message-editing",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 39794,
+      "status": "in progress",
+      "title": "Migrate compose and message-edit banners to the modern banner component",
+      "updated_at": "2026-12-04T13:04:35Z",
+      "url": "https://github.com/zulip/zulip/issues/39794"
+    },
+    "39969": {
+      "assignees": [
+        "AdityaxDeore"
+      ],
+      "labels": [
+        "area: settings (admin/org)",
+        "area: settings ui",
+        "has completion candidate",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 39969,
+      "status": "in progress",
+      "title": "Improve setting custom time limit for time based organization settings.",
+      "updated_at": "2027-01-01T11:53:23Z",
+      "url": "https://github.com/zulip/zulip/issues/39969"
+    },
+    "40722": {
+      "assignees": [
+        "Cyberhet"
+      ],
+      "labels": [
+        "area: message-editing (topics)",
+        "area: topics",
+        "help wanted",
+        "in progress",
+        "priority: low"
+      ],
+      "number": 40722,
+      "status": "in progress",
+      "title": "Notify sender when topic of their scheduled message is moved.",
+      "updated_at": "2026-12-28T12:13:51Z",
+      "url": "https://github.com/zulip/zulip/issues/40722"
+    },
+    "41131": {
+      "assignees": [
+        "Prateek007380"
+      ],
+      "labels": [
+        "area: testing-infrastructure",
+        "area: tooling",
+        "help wanted",
+        "in progress",
+        "umbrella list"
+      ],
+      "number": 41131,
+      "status": "in progress",
+      "title": "populate_db: Generate conversations instead of unrelated messages",
+      "updated_at": "2027-01-01T11:21:33Z",
+      "url": "https://github.com/zulip/zulip/issues/41131"
+    },
+    "41143": {
+      "assignees": [
+        "Sanjubhati1010"
+      ],
+      "labels": [
+        "help wanted",
+        "in progress",
+        "priority: low"
+      ],
+      "number": 41143,
+      "status": "in progress",
+      "title": "Mobile web: Direct links to Notifications open the Settings list instead",
+      "updated_at": "2026-12-28T10:54:15Z",
+      "url": "https://github.com/zulip/zulip/issues/41143"
+    },
+    "41156": {
+      "assignees": [
+        "ayushi2577"
+      ],
+      "labels": [
+        "area: internationalization",
+        "bug",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 41156,
+      "status": "in progress",
+      "title": "To-do list default title is in English when the title field is empty",
+      "updated_at": "2026-12-31T19:01:25Z",
+      "url": "https://github.com/zulip/zulip/issues/41156"
+    },
+    "5090": {
+      "assignees": [
+        "Tanaya-2007"
+      ],
+      "labels": [
+        "area: api",
+        "help wanted",
+        "in progress"
+      ],
+      "number": 5090,
+      "status": "in progress",
+      "title": "Add deactivated_redirect URLField to server_settings API endpoint",
+      "updated_at": "2026-12-28T11:53:48Z",
+      "url": "https://github.com/zulip/zulip/issues/5090"
+    },
+    "7719": {
+      "assignees": [
+        "Duke2nuke"
+      ],
+      "labels": [
+        "area: notifications (messages)",
+        "help wanted",
+        "in progress",
+        "new feature"
+      ],
+      "number": 7719,
+      "status": "in progress",
+      "title": "Allow notifying mentioned non-subscribed users as alternative to subscribing them",
+      "updated_at": "2026-12-24T08:50:21Z",
+      "url": "https://github.com/zulip/zulip/issues/7719"
+    }
+  },
+  "notified": [],
+  "version": 1
+}
