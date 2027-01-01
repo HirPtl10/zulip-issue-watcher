@@ -11,10 +11,11 @@ def issue_snapshot(issue, status=None):
 
 def load_state(path):
     path = Path(path)
-    if not path.exists(): return {"version": STATE_VERSION, "issues": {}, "notified": []}
+    if not path.exists(): return {"version": STATE_VERSION, "initialized": False, "issues": {}, "notified": []}
     try:
         data = json.loads(path.read_text())
-        return {"version": STATE_VERSION, "issues": data.get("issues", {}), "notified": data.get("notified", [])}
+        issues = data.get("issues", {})
+        return {"version": STATE_VERSION, "initialized": data.get("initialized", bool(issues)), "issues": issues, "notified": data.get("notified", [])}
     except (OSError, ValueError) as exc:
         raise RuntimeError(f"Could not read state file {path}: {exc}") from exc
 
@@ -23,6 +24,11 @@ def save_state(path, state):
     temporary = path.with_suffix(path.suffix + ".tmp")
     temporary.write_text(json.dumps(state, indent=2, sort_keys=True) + "\n")
     temporary.replace(path)
+
+def initialize_baseline(state, current):
+    state = dict(state)
+    state.update({"initialized": True, "issues": current})
+    return state
 
 def compare_issues(previous, current):
     """Return meaningful events. Current issue values must be snapshots."""
@@ -56,3 +62,8 @@ def event_key(event):
 
 def unseen_events(events, notified):
     return [event for event in events if event_key(event) not in set(notified)]
+
+def notifiable_events(events):
+    """Only emit changes that identify a currently actionable issue."""
+    useful = {"new_issue", "newly_labelled_help_wanted", "in_progress_removed", "assignee_removed", "became_available", "status_changed", "labels_changed"}
+    return [event for event in events if event["type"] in useful and event["issue"].get("status") == "available"]

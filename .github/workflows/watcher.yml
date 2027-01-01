@@ -19,7 +19,7 @@ jobs:
           if git fetch origin watcher-state; then
             git show origin/watcher-state:.watcher-state.json > .watcher-state.json
           else
-            echo '{"version":1,"issues":{},"notified":[]}' > .watcher-state.json
+            echo '{"version":1,"initialized":false,"issues":{},"notified":[]}' > .watcher-state.json
           fi
       - uses: actions/setup-python@v5
         with:

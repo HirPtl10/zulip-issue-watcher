@@ -1,4 +1,4 @@
-from typing import Any
+import time
 import requests
 
 API_BASE = "https://api.github.com"
@@ -47,15 +47,24 @@ class GitHubClient:
     def list_repository_issues(self, owner, repo):
         return self.get(f"/repos/{owner}/{repo}/issues", {"state": "open", "per_page": 100})
 
-    def create_issue(self, owner, repo, title, body):
+    def create_issue(self, owner, repo, title, body, max_retries=3):
         if "Authorization" not in self.session.headers:
             raise GitHubAPIError("GITHUB_TOKEN is required for notifications")
-        try:
-            response = self.session.post(f"{API_BASE}/repos/{owner}/{repo}/issues", json={"title": title, "body": body}, timeout=self.timeout)
-            response.raise_for_status()
-        except requests.RequestException as exc:
-            raise GitHubAPIError(f"Could not create notification issue: {exc}") from exc
-        return response.json()
+        payload = {"title": title, "body": body}
+        for attempt in range(max_retries + 1):
+            response = None
+            try:
+                response = self.session.post(f"{API_BASE}/repos/{owner}/{repo}/issues", json=payload, timeout=self.timeout)
+                if response.status_code in {500, 502, 503, 504} and attempt < max_retries:
+                    time.sleep(2 ** attempt)
+                    continue
+                response.raise_for_status()
+                return response.json()
+            except requests.RequestException as exc:
+                detail = getattr(response, "text", "") if response is not None else str(exc)
+                status = getattr(response, "status_code", "network")
+                raise GitHubAPIError(f"Could not create notification issue (status={status}): {detail[:1000]}") from exc
+        raise GitHubAPIError("Could not create notification issue after retries")
 
 
 def get_zulip_issues():

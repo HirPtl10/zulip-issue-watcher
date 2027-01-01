@@ -5,7 +5,7 @@ from pathlib import Path
 from unittest.mock import Mock
 from src.filters import classify_issue, analyze_issues
 from src.github_api import GitHubClient
-from src.state import compare_issues, unseen_events, event_key, issue_snapshot, load_state, save_state
+from src.state import compare_issues, unseen_events, event_key, issue_snapshot, load_state, save_state, initialize_baseline, notifiable_events
 
 def issue(number, labels=(), assignees=()):
     return {"number": number, "title": f"Issue {number}", "labels": [{"name": x} for x in labels], "assignees": [{"login": x} for x in assignees], "updated_at": "2025-01-01T00:00:00Z", "html_url": "https://example.test"}
@@ -66,5 +66,38 @@ class WatcherTests(unittest.TestCase):
             self.assertEqual(load_state(path)["issues"], {})
             save_state(path, {"version": 1, "issues": {"1": {"status": "available"}}, "notified": ["x"]})
             self.assertEqual(load_state(path)["notified"], ["x"])
+
+    def test_first_run_baseline_does_not_create_events_for_existing_issues(self):
+        current = {str(n): issue_snapshot(issue(n, ("help wanted", "in progress")), "in progress") for n in range(1, 54)}
+        baseline = initialize_baseline(load_state(Path("/path/that/does/not/exist")), current)
+        self.assertTrue(baseline["initialized"])
+        self.assertEqual(len(notifiable_events(compare_issues(baseline["issues"], current))), 0)
+
+    def test_transient_500_retries_and_succeeds(self):
+        session = Mock(); session.headers = {}
+        client = GitHubClient(token="token", session=session)
+        failed = Mock(status_code=500, text="temporary GitHub failure")
+        failed.raise_for_status.side_effect = __import__("requests").HTTPError(response=failed)
+        success = Mock(status_code=201)
+        success.json.return_value = {"number": 1}
+        client.session.post.side_effect = [failed, success]
+        import src.github_api as api
+        original_sleep = api.time.sleep
+        api.time.sleep = lambda _: None
+        try:
+            self.assertEqual(client.create_issue("owner", "repo", "title", "body")["number"], 1)
+        finally:
+            api.time.sleep = original_sleep
+        self.assertEqual(client.session.post.call_count, 2)
+
+    def test_permanent_http_error_is_not_retried(self):
+        session = Mock(); session.headers = {}
+        client = GitHubClient(token="token", session=session)
+        failed = Mock(status_code=403, text="permission denied")
+        failed.raise_for_status.side_effect = __import__("requests").HTTPError(response=failed)
+        client.session.post.return_value = failed
+        with self.assertRaisesRegex(Exception, "status=403"):
+            client.create_issue("owner", "repo", "title", "body")
+        self.assertEqual(client.session.post.call_count, 1)
 
 if __name__ == "__main__": unittest.main()
