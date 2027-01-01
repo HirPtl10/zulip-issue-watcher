@@ -115,19 +115,16 @@
       "url": "https://github.com/zulip/zulip/issues/158"
     },
     "16040": {
-      "assignees": [
-        "Bhavana-bit"
-      ],
+      "assignees": [],
       "labels": [
         "area: settings (admin/org)",
         "help wanted",
-        "in progress",
         "ux"
       ],
       "number": 16040,
-      "status": "in progress",
+      "status": "available",
       "title": "Distinguish between full and new members in organization settings",
-      "updated_at": "2026-12-28T11:53:42Z",
+      "updated_at": "2027-01-01T17:53:23Z",
       "url": "https://github.com/zulip/zulip/issues/16040"
     },
     "17495": {
@@ -468,21 +465,18 @@
       "url": "https://github.com/zulip/zulip/issues/30931"
     },
     "31891": {
-      "assignees": [
-        "pavitar-bhargav"
-      ],
+      "assignees": [],
       "labels": [
         "area: message feed (embeds)",
         "bug",
         "has completion candidate",
         "help wanted",
-        "in progress",
         "priority: high"
       ],
       "number": 31891,
-      "status": "in progress",
+      "status": "available",
       "title": "YouTube Link Previews Broken Due to Bot Detection",
-      "updated_at": "2026-12-28T11:53:33Z",
+      "updated_at": "2027-01-01T17:53:14Z",
       "url": "https://github.com/zulip/zulip/issues/31891"
     },
     "31985": {
@@ -689,21 +683,18 @@
       "url": "https://github.com/zulip/zulip/issues/38839"
     },
     "39005": {
-      "assignees": [
-        "shauryasrivastava8b8378-ops"
-      ],
+      "assignees": [],
       "labels": [
         "area: keyboard ui",
         "area: modals and overlays",
         "bug",
         "has completion candidate",
-        "help wanted",
-        "in progress"
+        "help wanted"
       ],
       "number": 39005,
-      "status": "in progress",
+      "status": "available",
       "title": "Keyboard navigation for message action buttons in overlays",
-      "updated_at": "2026-12-30T14:37:45Z",
+      "updated_at": "2027-01-01T18:43:32Z",
       "url": "https://github.com/zulip/zulip/issues/39005"
     },
     "39342": {
@@ -821,18 +812,15 @@
       "url": "https://github.com/zulip/zulip/issues/41156"
     },
     "5090": {
-      "assignees": [
-        "Tanaya-2007"
-      ],
+      "assignees": [],
       "labels": [
         "area: api",
-        "help wanted",
-        "in progress"
+        "help wanted"
       ],
       "number": 5090,
-      "status": "in progress",
+      "status": "available",
       "title": "Add deactivated_redirect URLField to server_settings API endpoint",
-      "updated_at": "2026-12-28T11:53:48Z",
+      "updated_at": "2027-01-01T17:53:26Z",
       "url": "https://github.com/zulip/zulip/issues/5090"
     },
     "7719": {
@@ -852,6 +840,27 @@
       "url": "https://github.com/zulip/zulip/issues/7719"
     }
   },
-  "notified": [],
+  "notified": [
+    "in_progress_removed:5090:2027-01-01T17:53:26Z",
+    "assignee_removed:5090:2027-01-01T17:53:26Z",
+    "status_changed:5090:in progress->available:2027-01-01T17:53:26Z",
+    "labels_changed:5090:2027-01-01T17:53:26Z",
+    "became_available:5090:2027-01-01T17:53:26Z",
+    "in_progress_removed:16040:2027-01-01T17:53:23Z",
+    "assignee_removed:16040:2027-01-01T17:53:23Z",
+    "status_changed:16040:in progress->available:2027-01-01T17:53:23Z",
+    "labels_changed:16040:2027-01-01T17:53:23Z",
+    "became_available:16040:2027-01-01T17:53:23Z",
+    "in_progress_removed:31891:2027-01-01T17:53:14Z",
+    "assignee_removed:31891:2027-01-01T17:53:14Z",
+    "status_changed:31891:in progress->available:2027-01-01T17:53:14Z",
+    "labels_changed:31891:2027-01-01T17:53:14Z",
+    "became_available:31891:2027-01-01T17:53:14Z",
+    "in_progress_removed:39005:2027-01-01T18:43:32Z",
+    "assignee_removed:39005:2027-01-01T18:43:32Z",
+    "status_changed:39005:in progress->available:2027-01-01T18:43:32Z",
+    "labels_changed:39005:2027-01-01T18:43:32Z",
+    "became_available:39005:2027-01-01T18:43:32Z"
+  ],
   "version": 1
 }
