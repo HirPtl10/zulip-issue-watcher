@@ -1,0 +1,36 @@
+name: Manually claim Zulip issue
+
+on:
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: "Issue number in zulip/zulip"
+        required: true
+        type: string
+      confirm_claim:
+        description: "Explicitly confirm posting @zulipbot claim"
+        required: true
+        type: choice
+        options:
+          - "no"
+          - "yes"
+
+permissions:
+  contents: read
+
+jobs:
+  claim:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install -r requirements.txt
+      - name: Validate and claim
+        env:
+          ZULIP_GITHUB_TOKEN: ${{ secrets.ZULIP_GITHUB_TOKEN }}
+        run: >-
+          python -m src.claim
+          --issue-number "${{ inputs.issue_number }}"
+          --confirm-claim "${{ inputs.confirm_claim }}"

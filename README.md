@@ -26,3 +26,11 @@ State is stored as `.watcher-state.json` on a dedicated `watcher-state` branch. 
 The watcher uses the REST list endpoint with pagination, excludes pull requests, handles timeouts and rate limits, and refuses to save a snapshot when fetching fails. Notification keys include the event, issue number, transition, and GitHub `updated_at`; successful notifications are saved immediately so a later failure retries only unfinished events. A failed notification or state push fails the workflow visibly.
 
 If the state branch is missing, the first run starts with an empty snapshot. If the token lacks permissions, the report still works without `--notify`, but notification creation or state persistence will fail clearly.
+
+## Manual Zulip claiming
+
+Claiming is intentionally isolated from the scheduled watcher. The `Manually claim Zulip issue` workflow is only triggered by `workflow_dispatch` and requires both an issue number and the explicit `yes` confirmation. It hardcodes the target repository to `zulip/zulip`, verifies that the issue is open, has `help wanted`, is not `in progress`, and has no assignee, then checks for an existing exact `@zulipbot claim` comment before posting one.
+
+The workflow needs a repository secret named `ZULIP_GITHUB_TOKEN`. The built-in `GITHUB_TOKEN` is scoped to the repository containing the workflow and cannot write comments to `zulip/zulip`; GitHub documents that cross-repository access requires a separately authorized token. Use a fine-grained personal access token limited to `zulip/zulip` with Issues: Read and write, or another token authorized to comment there. Never print or commit the token.
+
+To use it, open the repository's Actions tab, select `Manually claim Zulip issue`, choose `Run workflow`, enter the Zulip issue number, and select `yes` only after reviewing the issue. A declined confirmation or failed validation makes no comment.

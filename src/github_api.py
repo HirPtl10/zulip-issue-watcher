@@ -29,6 +29,24 @@ class GitHubClient:
             raise GitHubAPIError(f"GitHub API returned {response.status_code}: {response.text[:300]}") from exc
         return response.json()
 
+    def get_issue(self, owner, repo, number):
+        return self.get(f"/repos/{owner}/{repo}/issues/{number}")
+
+    def list_comments(self, owner, repo, number):
+        return self.get(f"/repos/{owner}/{repo}/issues/{number}/comments", {"per_page": 100})
+
+    def create_comment(self, owner, repo, number, body):
+        if "Authorization" not in self.session.headers:
+            raise GitHubAPIError("ZULIP_GITHUB_TOKEN is required to comment on Zulip issues")
+        try:
+            response = self.session.post(f"{API_BASE}/repos/{owner}/{repo}/issues/{number}/comments", json={"body": body}, timeout=self.timeout)
+            response.raise_for_status()
+        except requests.RequestException as exc:
+            detail = getattr(response, "text", "") if "response" in locals() else str(exc)
+            status = getattr(response, "status_code", "network") if "response" in locals() else "network"
+            raise GitHubAPIError(f"Could not create Zulip claim comment (status={status}): {detail[:1000]}") from exc
+        return response.json()
+
     def list_help_wanted_issues(self, owner="zulip", repo="zulip"):
         issues = {}
         page = 1
