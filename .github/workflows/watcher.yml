@@ -42,5 +42,9 @@ jobs:
           fi
           cp .watcher-state.json "$RUNNER_TEMP/watcher-state/.watcher-state.json"
           git -C "$RUNNER_TEMP/watcher-state" add .watcher-state.json
+          if git -C "$RUNNER_TEMP/watcher-state" diff --cached --quiet; then
+            echo "Watcher state unchanged; nothing to persist."
+            exit 0
+          fi
           git -C "$RUNNER_TEMP/watcher-state" commit -m "Update watcher state"
           git -C "$RUNNER_TEMP/watcher-state" push origin HEAD:watcher-state

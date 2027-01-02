@@ -21,6 +21,8 @@ Use `GITHUB_TOKEN` for authenticated API access. Use `--notify` only when `GITHU
 
 State is stored as `.watcher-state.json` on a dedicated `watcher-state` branch. The workflow creates that branch on its first successful run, restores it before fetching, and pushes the updated snapshot after notifications succeed. Workflow concurrency is serialized so scheduled runs cannot race on state.
 
+If a run produces no state changes, the persistence step reports that the state is unchanged and exits successfully; this is expected and is not a workflow failure.
+
 ## Behavior and troubleshooting
 
 The watcher uses the REST list endpoint with pagination, excludes pull requests, handles timeouts and rate limits, and refuses to save a snapshot when fetching fails. Notification keys include the event, issue number, transition, and GitHub `updated_at`; successful notifications are saved immediately so a later failure retries only unfinished events. A failed notification or state push fails the workflow visibly.
